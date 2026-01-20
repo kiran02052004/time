@@ -7,7 +7,7 @@ import React, {
 
 // Single background track
 const TRACK_URL =
-  "public\\happy-birthday-467864.mp3";
+  "/happy-birthday-467864.mp3";
 
 export const MusicPlayer = forwardRef<HTMLAudioElement>((props, ref) => {
   const internalAudioRef = useRef<HTMLAudioElement>(null);
