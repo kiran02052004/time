@@ -1,0 +1,7 @@
+{
+  "name": "Bhumi's Birthday Surprise",
+  "description": "A magical, interactive birthday experience featuring animations, music, and a personalized gallery.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
