@@ -3,9 +3,9 @@ import { Photo } from '../types';
 
 // Placeholder images
 const DEFAULT_PHOTOS = [
-  'public\\image2.jpg',
-  'public\\image1.png',
-  'public\\image3.png'
+  "/image2.jpg",
+  "/image1.png",
+  "/image3.png"
 ];
 
 export const Gallery: React.FC = () => {
